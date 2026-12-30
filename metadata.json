@@ -1,0 +1,6 @@
+{
+  "name": "SK LIVE STUDIO",
+  "description": "Professional Android YouTube gaming live streaming studio with MediaProjection screen capture, front facecam, dual audio mixer, live chat, telemetry, and official YouTube Live API integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

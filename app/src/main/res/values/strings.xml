@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">SK LIVE STUDIO</string>
+    <string name="studio_tagline">PRO STREAM DECK</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_mixer">Mixer</string>
+    <string name="nav_broadcast">Broadcast</string>
+
+    <string name="action_start_live">START LIVE</string>
+    <string name="action_end_live">END LIVE</string>
+    <string name="action_start_preview">Start Capture</string>
+    <string name="action_stop_preview">Stop Capture</string>
+    <string name="action_connect_youtube">Connect YouTube</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_send_chat">Send</string>
+    <string name="action_pick_thumbnail">Pick Thumbnail</string>
+    <string name="action_landscape_mode">Gaming Mode</string>
+    <string name="action_portrait_mode">Exit Gaming Mode</string>
+    <string name="action_grant_permissions">Grant Permissions</string>
+
+    <string name="label_viewers">VIEWERS</string>
+    <string name="label_subscribers">SUBSCRIBERS</string>
+    <string name="label_bitrate">BITRATE</string>
+    <string name="label_fps">FPS</string>
+    <string name="label_game_audio">Game Audio</string>
+    <string name="label_mic_audio">Microphone</string>
+    <string name="label_stream_title">Stream Title</string>
+    <string name="label_stream_description">Stream Description</string>
+    <string name="label_privacy">Privacy</string>
+    <string name="label_quality">Stream Quality</string>
+    <string name="label_capture_mode">Capture Source</string>
+    <string name="label_live_chat">Live Chat</string>
+    <string name="label_setup_guide">Setup Guide</string>
+
+    <string name="notification_channel_name">SK Live Studio Broadcast</string>
+    <string name="notification_channel_desc">Shows active screen capture and live streaming status</string>
+    <string name="notification_title_streaming">SK LIVE STUDIO • LIVE</string>
+    <string name="notification_title_capture">SK LIVE STUDIO • CAPTURING</string>
+    <string name="notification_text_streaming">Streaming live to YouTube</string>
+    <string name="notification_text_capture">Screen &amp; audio capture active</string>
+
+    <string name="cd_preview_monitor">Live stream preview monitor</string>
+    <string name="cd_facecam_overlay">Front camera facecam preview</string>
+    <string name="cd_channel_avatar">YouTube channel avatar</string>
+    <string name="cd_stream_thumbnail">Selected live stream thumbnail</string>
+    <string name="cd_toggle_mic">Toggle microphone mute</string>
+    <string name="cd_toggle_game_audio">Toggle game audio mute</string>
+    <string name="cd_toggle_camera">Toggle facecam</string>
+    <string name="cd_switch_camera">Switch front or rear camera</string>
+    <string name="cd_toggle_screen_share">Toggle screen sharing</string>
+    <string name="cd_toggle_landscape">Toggle landscape gaming mode</string>
+    <string name="cd_open_setup">Open YouTube API setup guide</string>
+    <string name="cd_send_message">Send live chat message</string>
+</resources>
